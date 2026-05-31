@@ -1,9 +1,11 @@
 .venv/
 __pycache__/
 *.pyc
+.DS_Store
 
 # Dados brutos do TSE (arquivos grandes)
 dados/prestacao_de_contas_eleitorais_candidatos_2024/
+dados/extrato_bancario_candidato_2024.csv
 
 # Arquivos gerados pelo modelo (podem ser regerados rodando os scripts)
 dados/features_candidatos.csv
