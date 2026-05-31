@@ -1,0 +1,6 @@
+pandas
+scikit-learn
+matplotlib
+shap
+fastapi
+uvicorn[standard]

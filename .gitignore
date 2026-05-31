@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+# Dados brutos do TSE (arquivos grandes)
+dados/prestacao_de_contas_eleitorais_candidatos_2024/
+
+# Arquivos gerados pelo modelo (podem ser regerados rodando os scripts)
+dados/features_candidatos.csv
+dados/ranking_anomalias.csv
+dados/ranking_prefeito.csv
+dados/ranking_vereador.csv
+dados/sem_dados_prefeito.csv
+dados/sem_dados_vereador.csv
+dados/relatorio_anomalias.md
+dados/*.png
